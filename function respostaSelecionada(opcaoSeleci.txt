@@ -1,0 +1,11 @@
+function respostaSelecionada(opcaoSelecionada) {
+    const afirmacoes = aleatorio(opcaoSelecionada.afirmacao);
+historiaFinal += afirmacoes + “ “;
+atual++;
+mostraPergunta();
+}
+import {aleatorio} from ‘./aleatorio.js’;
+import {perguntas} from ‘./perguntas.js;
+<script type=”module” src=”js/aleatorio.js”></script>
+<script type=”module” src=”js/perguntas.js”></script>
+<script type=”module” src=”js/script.js”></script>
